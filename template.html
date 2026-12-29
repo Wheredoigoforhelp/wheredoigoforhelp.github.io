@@ -33,11 +33,12 @@ h1{font-size:clamp(36px,7vw,64px);font-weight:800;letter-spacing:-.02em}.hero p{
 .tick{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}.tick input{width:24px;height:24px;accent-color:#3d0f1b}
 .people{display:block;width:100%;height:clamp(110px,20vw,214px)}
 @media(max-width:560px){.now .w{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:4px 8px}.now a{flex-direction:column;align-items:flex-start;gap:0;justify-content:center;font-size:13px;line-height:1.2}.now b{font-size:20px}.now i{display:none}.now .leave{font-size:15px;padding:0 10px;align-items:center}.hero .w{padding-block:22px 10px}.hero p{margin:8px 0 14px}}
+.hero .w{position:relative}.tip{position:absolute;right:max(16px,4vw);top:clamp(28px,5vw,56px);display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid currentColor;border-radius:23px;font-weight:600;text-decoration:none}.tip:hover{text-decoration:underline}@media(max-width:1100px){.tip{top:20px;min-height:44px;padding:0 14px;font-size:15px}.tip i{display:none}}@media print{.tip{display:none}}
 </style>
 <a class="skip" href="#needs">Skip to the list of help</a>
 <div class="now"><div class="w"><a href="tel:911"><b>9-1-1</b><span>Emergency</span></a><a href="tel:988"><b>9-8-8</b><span>Suicide crisis<i>, call or text</i></span></a><a href="tel:211"><b>2-1-1</b><span>Other help<i>, 24 hours</i></span></a><a class="leave" id="leave" href="https://weather.gc.ca/" rel="noreferrer"><span>Leave<i> this site</i></span></a></div></div>
 <header class="hero"><div class="w"><h1>Where do I go for help?</h1><p>Free and low-cost help in Durham Region. Pick what you need, then tap a number to call.</p>
-<form class="find" id="find" role="search"><input type="search" id="q" placeholder="Search, for example: rent" aria-label="Search for help" autocomplete="off"><select id="town" aria-label="Town"><option value="">All of Durham</option>{{TOWNS}}</select><label class="tick" for="day"><input type="checkbox" id="day">Open 24 hours</label></form></div>
+<form class="find" id="find" role="search"><input type="search" id="q" placeholder="Search, for example: rent" aria-label="Search for help" autocomplete="off"><select id="town" aria-label="Town"><option value="">All of Durham</option>{{TOWNS}}</select><label class="tick" for="day"><input type="checkbox" id="day">Open 24 hours</label></form><a class="tip" href="https://ko-fi.com/wheredoigoforhelp" target="_blank" rel="noopener" aria-label="Chip in to keep this site going, opens Ko-fi"><span>Chip in<i style="font-style:normal"> to keep this site going</i></span></a></div>
 {{PEOPLE}}</header>
 <style>
 .needs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;padding-block:32px 8px}
