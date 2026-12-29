@@ -12,7 +12,8 @@ C=[('crisis','In crisis','Someone to talk to right now','M4 13a8 8 0 0 1 16 0M4 
 ('disability','Disability','Services and support','M11 3.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3M11 8v6h5l2 5M11 10.500h4M8 11.500a5 5 0 1 0 6.500 6.500'),
 ('grief','Grief and loss','After a death','M12 21V11M12 11c-4 0-6-2.500-6-7 2.500 0 4 .8 6 3 2-2.200 3.500-3 6-3 0 4.500-2 7-6 7M12 18c-2.500 0-4.500-1-5-3.500M12 18c2.500 0 4.500-1 5-3.500'),
 ('groups','Support groups','People who have been there','M8 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M16 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M3 19c0-3.500 2-6 5-6s5 2.500 5 6M13.500 13.700c.7-.5 1.500-.7 2.500-.7 3 0 5 2.500 5 6'),
-('health','Health care','Nurses, clinics, dental','M9 3h6v6h6v6h-6v6H9v-6H3V9h6z'),
+('clinics','Walk-in clinics','Places and hours','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v5l3.500 2'),
+('health','Health care','Nurses, doctors, dental','M9 3h6v6h6v6h-6v6H9v-6H3V9h6z'),
 ('work','Jobs and training','Free help to find work','M3 8h18v11H3zM9 8V5h6v3M3 13h18'),
 ('rides','Rides and transit','Cheaper and accessible','M5 4h14v13H5zM5 11h14M8 17v3M16 17v3M8 14h1M15 14h1'),
 ('clothing','Clothes and furniture','Free or very low cost','M9 4l-6 3 2 4 2-1v10h10V10l2 1 2-4-6-3a3 3 0 0 1-6 0z'),
@@ -46,7 +47,7 @@ for k,n,s,d in C:
     if also:
         ids={c[0]:c[1] for c in C}
         more='<p class="also">See also: '+', '.join(f'<a href="#{l["category"]}">{e(l["name"])}</a>' for l in also)+'</p>'
-    note='<p class="note">If someone may check your phone, use a friend\'s phone or a library computer. The Leave button at the top takes you to a weather page, but it does not erase your browser history.</p>' if k=='abuse' else ''
+    note='<p class="note">If someone may check your phone, use a friend\'s phone or a library computer. The Leave button at the top takes you to a weather page, but it does not erase your browser history.</p>' if k=='abuse' else '<p class="note">Call before you go. Clinics can fill up early, and hours change on holidays. Bring your health card if you have one. For chest pain, trouble breathing or anything that feels like an emergency, call 9-1-1.</p>' if k=='clinics' else ''
     secs+=f'<section class="sec" id="{k}"><h2>{ico(d)}{n}</h2>{note}<ul class="cards">{"".join(map(card,own))}</ul>{more}</section>\n'
 nav=''.join(f'<a href="#{k}">{ico(d)}<b>{n}</b><span>{s}</span></a>' for k,n,s,d in C)
 # row of people holding hands
