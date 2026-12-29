@@ -104,9 +104,9 @@
    "1-855-310-2673"
   ],
   "website": "",
-  "hours": "",
+  "hours": "Open 24 hours",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [
    "youth"
   ],
@@ -176,9 +176,9 @@
    "1-800-263-3725"
   ],
   "website": "https://thedenisehouse.com",
-  "hours": "",
+  "hours": "24-hour phone line",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region shelters page",
   "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
@@ -192,9 +192,9 @@
    "1-866-437-4066"
   ],
   "website": "http://www.herizonhouse.com/",
-  "hours": "",
+  "hours": "24-hour phone line",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region shelters page",
   "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
@@ -208,9 +208,9 @@
    "1-800-338-3397"
   ],
   "website": "https://bethesdahouse.ca",
-  "hours": "",
+  "hours": "24-hour phone line",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region shelters page",
   "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
@@ -224,9 +224,9 @@
    "1-888-576-2997"
   ],
   "website": "https://ywcadurham.org/services/wish-shelter/",
-  "hours": "",
+  "hours": "24-hour phone line",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Police partner violence page",
   "source_url": "https://www.drps.ca/ipv",
@@ -294,9 +294,9 @@
    "1-844-433-0254"
   ],
   "website": "http://www.cornerstonedurham.com/",
-  "hours": "",
+  "hours": "Open 24 hours",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region shelters and warming page",
   "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
@@ -311,9 +311,9 @@
    "1-800-372-1102:5510"
   ],
   "website": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/",
-  "hours": "",
+  "hours": "Open 24 hours",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region homelessness page",
   "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/",
@@ -327,7 +327,7 @@
    "365-885-3173"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -344,9 +344,9 @@
    "1-844-433-0254"
   ],
   "website": "http://www.cornerstonedurham.com/",
-  "hours": "",
+  "hours": "Open 24 hours",
   "town": "Oshawa",
-  "open24": false,
+  "open24": true,
   "also": [],
   "source": "Durham Region shelters and warming page",
   "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
@@ -381,7 +381,7 @@
    "1-866-666-1115"
   ],
   "website": "https://www.muslimwelfare.com",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Whitby",
   "open24": false,
   "also": [
@@ -399,7 +399,7 @@
    "905-239-9477"
   ],
   "website": "https://durhamyouth.com",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Ajax",
   "open24": false,
   "also": [
@@ -528,7 +528,7 @@
    "905-427-7123"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Ajax",
   "open24": false,
   "also": [],
@@ -544,7 +544,7 @@
    "905-839-9537"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Pickering",
   "open24": false,
   "also": [],
@@ -576,7 +576,7 @@
    "905-668-4022"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Whitby",
   "open24": false,
   "also": [],
@@ -592,7 +592,7 @@
    "905-723-6442"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Whitby",
   "open24": false,
   "also": [],
@@ -608,7 +608,7 @@
    "905-668-5101"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Whitby",
   "open24": false,
   "also": [],
@@ -624,7 +624,7 @@
    "905-728-7525"
   ],
   "website": "https://simcoehall.com/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Oshawa",
   "open24": false,
   "also": [],
@@ -736,7 +736,7 @@
    "905-985-3087"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Scugog",
   "open24": false,
   "also": [],
@@ -752,7 +752,7 @@
    "905-852-6262"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Uxbridge",
   "open24": false,
   "also": [],
@@ -768,7 +768,7 @@
    "705-432-2444"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Brock",
   "open24": false,
   "also": [],
@@ -784,7 +784,7 @@
    "705-426-1771"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Brock",
   "open24": false,
   "also": [],
@@ -835,7 +835,7 @@
    "905-666-6239:1803"
   ],
   "website": "https://www.durham.ca/living-here/living-with-low-income/housing-outreach-eviction-prevention-and-utility-and-rent-arrears-resources/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -934,7 +934,7 @@
    "905-436-8760"
   ],
   "website": "https://durham.cmha.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -951,7 +951,7 @@
    "1-877-282-8932"
   ],
   "website": "https://www.cfsdurham.com",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -967,7 +967,7 @@
    "905-666-6240"
   ],
   "website": "https://www.durham.ca/living-here/counselling/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -983,7 +983,7 @@
    "905-666-0831"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1017,7 +1017,7 @@
    "1-877-227-3217"
   ],
   "website": "https://www.durhamchc.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1050,7 +1050,7 @@
    "1-888-297-2202"
   ],
   "website": "https://www.durhamcommunitylegalclinic.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1085,7 +1085,7 @@
    "1-866-516-3116:235"
   ],
   "website": "https://lukesplace.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1103,7 +1103,7 @@
    "905-404-2420"
   ],
   "website": "https://refugeoutreach.com/programs",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Oshawa",
   "open24": false,
   "also": [
@@ -1121,7 +1121,7 @@
    "1-888-454-6275"
   ],
   "website": "https://www.kinark.on.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1139,7 +1139,7 @@
    "1-888-579-5914"
   ],
   "website": "https://frontenacyouthservices.org",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1157,7 +1157,7 @@
    "1-800-268-9688"
   ],
   "website": "https://www.youthline.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1175,7 +1175,7 @@
    "905-433-1551"
   ],
   "website": "https://www.durhamcas.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1193,9 +1193,9 @@
    "1-866-299-1011"
   ],
   "website": "https://www.ontario.ca/seniors",
-  "hours": "",
+  "hours": "Open 24 hours",
   "town": "All Durham",
-  "open24": false,
+  "open24": true,
   "also": [
    "abuse",
    "report"
@@ -1213,7 +1213,7 @@
    "905-668-6223"
   ],
   "website": "https://www.communitycaredurham.on.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1233,7 +1233,7 @@
    "1-855-892-9992"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1323,7 +1323,7 @@
    "905-576-1445"
   ],
   "website": "https://www.aidsdurham.com/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Oshawa",
   "open24": false,
   "also": [
@@ -1343,7 +1343,7 @@
    "1-800-387-4870"
   ],
   "website": "https://www.bfodurham.net",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1381,7 +1381,7 @@
    "905-579-4833"
   ],
   "website": "https://hearthplace.org",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Oshawa",
   "open24": false,
   "also": [
@@ -1401,7 +1401,7 @@
    "1-833-392-7363"
   ],
   "website": "https://www.lh.ca/our-services/mental-health-and-addictions/distress-centre-durham/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1419,7 +1419,7 @@
    "1-888-255-6680"
   ],
   "website": "https://www.communitycaredurham.on.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1438,7 +1438,7 @@
    "1-877-404-5591"
   ],
   "website": "https://www.aadurham.org",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1456,7 +1456,7 @@
    "1-888-811-3887"
   ],
   "website": "https://www.cloana.org",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1475,7 +1475,7 @@
    "416-410-3809"
   ],
   "website": "https://al-anon.alateen.on.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1529,7 +1529,7 @@
    "1-888-579-1520"
   ],
   "website": "https://www.drps.ca/community-safety-and-support/hate-crime",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1599,7 +1599,7 @@
    "1-866-658-9022"
   ],
   "website": "https://cybertip.ca/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1772,7 +1772,7 @@
    "905-579-1821"
   ],
   "website": "https://www.denc.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1790,7 +1790,7 @@
    "905-438-1041"
   ],
   "website": "https://www.employmenthelp.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Oshawa",
   "open24": false,
   "also": [],
@@ -1806,7 +1806,7 @@
    "905-697-4472"
   ],
   "website": "https://www.employmenthelp.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Clarington",
   "open24": false,
   "also": [],
@@ -1871,7 +1871,7 @@
    "1-800-304-6180"
   ],
   "website": "https://www.grandviewkids.ca",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1890,7 +1890,7 @@
    "905-579-5267"
   ],
   "website": "https://www.phdurham.com",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1926,7 +1926,7 @@
    "1-800-841-2729"
   ],
   "website": "https://www.durham.ca/health-and-wellness/babies-and-toddlers/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -1942,7 +1942,7 @@
    "1-800-841-2729"
   ],
   "website": "https://www.durham.ca/health-and-wellness/babies-and-toddlers/perinatal-mood-disorders/steps-to-wellness-before-and-after-baby/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -1962,7 +1962,7 @@
    "1-877-282-8932"
   ],
   "website": "https://www.roseofdurham.com",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2082,7 +2082,7 @@
    "1-877-227-3217"
   ],
   "website": "https://www.durhamchc.ca/our-services/equity-based-programs/indigenous-health-wellness/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2100,7 +2100,7 @@
    "905-231-0533"
   ],
   "website": "https://www.pflagdurhamregion.com/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2118,7 +2118,7 @@
    "1-866-247-0055"
   ],
   "website": "https://www.durhamregiontransit.com/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2136,7 +2136,7 @@
    "1-866-247-0055:1"
   ],
   "website": "https://durhamregiontransit.com/en/routes-and-schedules/on-demand-service.aspx",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2155,7 +2155,7 @@
    "1-866-247-0055"
   ],
   "website": "https://durhamregiontransit.com/en/routes-and-schedules/on-demand-service.aspx",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [],
@@ -2203,7 +2203,7 @@
    "905-430-3454"
   ],
   "website": "",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "Whitby",
   "open24": false,
   "also": [],
@@ -2235,7 +2235,7 @@
    "905-579-8482"
   ],
   "website": "https://johnhoward.on.ca/durham/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2255,7 +2255,7 @@
    "905-623-6814"
   ],
   "website": "https://johnhoward.on.ca/housing-services/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2273,7 +2273,7 @@
    "905-579-8482"
   ],
   "website": "https://johnhoward.on.ca/durham/justice-services/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2362,7 +2362,7 @@
    "1-800-472-7789"
   ],
   "website": "https://www.autismontario.com/",
-  "hours": "",
+  "hours": "(check hours)",
   "town": "All Durham",
   "open24": false,
   "also": [
@@ -2370,6 +2370,73 @@
   ],
   "source": "Durham Regional Police",
   "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Sexual Health Clinic, Oshawa",
+  "what": "Free testing and treatment for infections, and birth control help. Call to book. Oshawa Centre, 419 King St W, Suite 180.",
+  "phones": [
+   "905-433-8901",
+   "1-800-314-8533"
+  ],
+  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Region of Durham",
+  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Sexual Health Clinic, Pickering",
+  "what": "Free testing and treatment for infections, and birth control help. Call to book. 1355 Kingston Rd, Unit 14A.",
+  "phones": [
+   "905-420-8781"
+  ],
+  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
+  "town": "Pickering",
+  "open24": false,
+  "also": [],
+  "source": "Region of Durham",
+  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Health Care Connect",
+  "what": "Sign up to be matched with a family doctor or nurse practitioner. You need an Ontario health card.",
+  "phones": [
+   "8-1-1"
+  ],
+  "website": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "clinics"
+  ],
+  "source": "Government of Ontario",
+  "source_url": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Your pharmacist",
+  "what": "Pharmacists can prescribe for some minor problems, like pink eye, cold sores and bladder infections. Free with a health card.",
+  "phones": [],
+  "website": "",
+  "hours": "Any pharmacy, no appointment",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "clinics"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://lakeridgehealth.on.ca/en/ourservices/resources/Cancer/What-to-Do-if-You-Do-Not-Have-a-Family-Doctor-or-Nurse-Practitioner.pdf",
   "checked": "2026-12-29"
  },
  {
@@ -2389,60 +2456,6 @@
   ],
   "source": "Central East Healthline",
   "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=208515",
-  "checked": "2026-12-29"
- },
- {
-  "category": "clinics",
-  "name": "Bowmanville Urgent Care Clinic",
-  "what": "Same-day care for minor illnesses and injuries. 222 King St E, Suite 1104.",
-  "phones": [
-   "905-623-6458"
-  ],
-  "website": "https://www.bowmanvillehealthcentre.ca",
-  "hours": "Weekdays, 9 am to 8 pm. Weekends, 10 am to 4 pm",
-  "town": "Clarington",
-  "open24": false,
-  "also": [
-   "health"
-  ],
-  "source": "Central East Healthline",
-  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50131",
-  "checked": "2026-12-29"
- },
- {
-  "category": "clinics",
-  "name": "Clarington Urgent Care Clinic",
-  "what": "Same-day care for minor illnesses and injuries. Inside Walmart, 2320 Hwy 2, Bowmanville. Bring your health card.",
-  "phones": [
-   "905-697-1466"
-  ],
-  "website": "",
-  "hours": "Weekdays, 9 am to 5 pm",
-  "town": "Clarington",
-  "open24": false,
-  "also": [
-   "health"
-  ],
-  "source": "Central East Healthline",
-  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=179191",
-  "checked": "2026-12-29"
- },
- {
-  "category": "clinics",
-  "name": "Valleyview, Courtice",
-  "what": "Walk-in clinic. 1656 Nash Rd, Unit 3.",
-  "phones": [
-   "905-674-1447"
-  ],
-  "website": "https://valleyviewmedical.ca/",
-  "hours": "Weekdays, 9 am to 7 pm. Weekends, 10 am to 3 pm",
-  "town": "Clarington",
-  "open24": false,
-  "also": [
-   "health"
-  ],
-  "source": "Valleyview Medical Centre",
-  "source_url": "https://valleyviewmedical.ca/",
   "checked": "2026-12-29"
  },
  {
@@ -2519,6 +2532,114 @@
  },
  {
   "category": "clinics",
+  "name": "Oshawa Clinic urgent care",
+  "what": "Same-day care for minor illnesses and injuries. 117 King St E.",
+  "phones": [
+   "905-723-8551"
+  ],
+  "website": "https://www.oshawaclinic.com/",
+  "hours": "(check hours)",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Oshawa Clinic",
+  "source_url": "https://www.oshawaclinic.com/oshawa-urgent-care",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Intrepid Medical Centre",
+  "what": "Walk-in clinic. 379 Bond St W, Unit 500.",
+  "phones": [
+   "905-240-4678"
+  ],
+  "website": "https://intrepidhealthgroup.com/clinics/walk-in-clinic-and-urgent-care-in-oshawa/",
+  "hours": "Mon, Wed and Fri, 9:30 am to 4:30 pm. Tue, 9:30 am to 6 pm. Thu, 9:30 am to 7 pm. Sat, 10 am to 2 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Intrepid Health Group",
+  "source_url": "https://intrepidhealthgroup.com/clinics/walk-in-clinic-and-urgent-care-in-oshawa/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "New Dawn Medical Clinic",
+  "what": "Walk-in clinic. 111 Simcoe St N, Unit 100.",
+  "phones": [
+   "905-440-7520"
+  ],
+  "website": "https://newdawnwalkin.ca/oshawa/",
+  "hours": "(check hours)",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "New Dawn",
+  "source_url": "https://newdawnwalkin.ca/oshawa/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Harmony Medical Clinic",
+  "what": "Walk-in clinic. In the Real Canadian Superstore, 1385 Harmony Rd N.",
+  "phones": [
+   "905-436-9646"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Lakeview Medical Clinic",
+  "what": "Walk-in clinic. 799 Park Rd S.",
+  "phones": [
+   "905-595-3078"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Windfields Medical Centre",
+  "what": "Walk-in clinic. 2620 Simcoe St N, Unit 1.",
+  "phones": [
+   "905-432-9463:2"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
   "name": "Family Care Medical Centre",
   "what": "Same-day care for minor illnesses and injuries. 3050 Garden St, Suite 104.",
   "phones": [
@@ -2573,6 +2694,96 @@
  },
  {
   "category": "clinics",
+  "name": "Whitby Urgent Care Clinic",
+  "what": "Walk-in clinic. Children too. 1615 Dundas St E.",
+  "phones": [
+   "905-436-2273"
+  ],
+  "website": "https://www.whitbyurgentcare.com",
+  "hours": "Weekdays, 9 am to 5 pm. Sat, 9 am to 4 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "ERstat clinic directory",
+  "source_url": "https://erstat.ca/clinics/on/whitby-urgent-care-clinic-durham-kidskare-pediatric-urgent-care-centre",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Whitby Clinic",
+  "what": "Walk-in clinic. 200 Brock St N.",
+  "phones": [
+   "905-668-3378"
+  ],
+  "website": "",
+  "hours": "Mon to Thu, 5 to 8 pm. Sat, 10 am to 2 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=51652",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Glen Hill Medical Clinic",
+  "what": "Walk-in clinic. 80 Thickson Rd S.",
+  "phones": [
+   "905-674-0455"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Town of Whitby",
+  "source_url": "https://www.whitby.ca/community-and-people/find-a-family-doctor/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Care4You Medical Centre",
+  "what": "Walk-in clinic. 1200 Rossland Rd E, Unit 4.",
+  "phones": [
+   "905-493-1666"
+  ],
+  "website": "",
+  "hours": "Weekdays (check hours). Weekends, 9 am to 2 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "ERstat clinic directory",
+  "source_url": "https://erstat.ca/clinics/on/whitby",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Whitby Health Centre",
+  "what": "Walk-in clinic. 198 Des Newman Blvd. Part of the Oshawa Clinic.",
+  "phones": [
+   "905-723-8551"
+  ],
+  "website": "https://www.oshawaclinic.com/",
+  "hours": "(check hours)",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
   "name": "Westney Heights Medical Centre",
   "what": "Same-day care for minor illnesses and injuries. 15 Westney Rd N, Unit 2.",
   "phones": [
@@ -2591,13 +2802,31 @@
  },
  {
   "category": "clinics",
+  "name": "Kingston Medical Clinic",
+  "what": "Walk-in clinic. 65 Kingston Rd E, Unit 1.",
+  "phones": [
+   "905-239-4400"
+  ],
+  "website": "",
+  "hours": "Mon to Thu, 9 am to 4 pm. Fri, 9 am to 2 pm. Sat, 9 am to 1 pm",
+  "town": "Ajax",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "ERstat clinic directory",
+  "source_url": "https://erstat.ca/clinics/on/kingston-medical-clinic",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
   "name": "Pickering First Place Medical Clinic",
-  "what": "Walk-in clinic. 1550 Kingston Rd. Closed Wednesdays. Call about Thursdays.",
+  "what": "Walk-in clinic. 1550 Kingston Rd. Closed Wednesdays.",
   "phones": [
    "905-420-7835"
   ],
   "website": "https://pickeringclinic.com",
-  "hours": "Mon, 10 am to 6 pm. Tue, 10 am to 4 pm. Fri, 11 am to 6 pm. Sat, 10 am to 2 pm",
+  "hours": "Mon, 10 am to 6 pm. Tue, 10 am to 4 pm. Thu (check hours). Fri, 11 am to 6 pm. Sat, 10 am to 2 pm",
   "town": "Pickering",
   "open24": false,
   "also": [
@@ -2628,6 +2857,168 @@
  },
  {
   "category": "clinics",
+  "name": "Superseven Walk-in Clinic",
+  "what": "Walk-in clinic. 2200 Brock Rd, Unit 16.",
+  "phones": [
+   "905-427-7577"
+  ],
+  "website": "",
+  "hours": "Weekdays, 9:30 am to 8 pm. Sat, 10 am to 5 pm",
+  "town": "Pickering",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=188083",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Bowmanville Urgent Care Clinic",
+  "what": "Same-day care for minor illnesses and injuries. 222 King St E, Suite 1104.",
+  "phones": [
+   "905-623-6458"
+  ],
+  "website": "https://www.bowmanvillehealthcentre.ca",
+  "hours": "Weekdays, 9 am to 8 pm. Weekends, 10 am to 4 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50131",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Clarington Urgent Care Clinic",
+  "what": "Same-day care for minor illnesses and injuries. Inside Walmart, 2320 Hwy 2, Bowmanville. Bring your health card.",
+  "phones": [
+   "905-697-1466"
+  ],
+  "website": "",
+  "hours": "Weekdays, 9 am to 5 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=179191",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Valleyview, Courtice",
+  "what": "Walk-in clinic. 1656 Nash Rd, Unit 3.",
+  "phones": [
+   "905-674-1447"
+  ],
+  "website": "https://valleyviewmedical.ca/",
+  "hours": "Weekdays, 9 am to 7 pm. Weekends, 10 am to 3 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Valleyview Medical Centre",
+  "source_url": "https://valleyviewmedical.ca/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "King Street Medical Centre",
+  "what": "Walk-in clinic. 133 King St E, Unit 4, Bowmanville.",
+  "phones": [
+   "905-419-0110"
+  ],
+  "website": "",
+  "hours": "Mon to Thu, 9 am to 8 pm. Fri, 9 am to 5 pm. Sat, 9 am to 3 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=198370",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Courtice Health Centre urgent care",
+  "what": "Same-day care for minor illnesses and injuries. 1450 Hwy 2, Courtice. Part of the Oshawa Clinic.",
+  "phones": [
+   "905-723-8551"
+  ],
+  "website": "https://www.oshawaclinic.com/",
+  "hours": "Weekdays, 9 am to 8 pm. Weekends, 9 am to 3 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50495",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "HALO Medical Clinic",
+  "what": "Walk-in clinic. 2727 Courtice Rd, Unit B7, Courtice.",
+  "phones": [
+   "905-233-1919"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Medical Trust Clinic",
+  "what": "Walk-in clinic. 1428 Hwy 2, Courtice.",
+  "phones": [
+   "905-728-7915"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Walk-in Clinic and Medical Centre",
+  "what": "Walk-in clinic. 1405 Bloor St E, Unit 5, Courtice.",
+  "phones": [
+   "905-674-1237"
+  ],
+  "website": "",
+  "hours": "(check hours)",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://www.centraleasthealthline.ca/listservices.aspx?id=10072&region=DurhamNorthEast",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
   "name": "Medical Associates of Port Perry",
   "what": "Same-day clinic for minor illnesses and injuries. 462 Paxton St. Call first to ask how to get a spot.",
   "phones": [
@@ -2642,73 +3033,6 @@
   ],
   "source": "Central East Healthline",
   "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50986",
-  "checked": "2026-12-29"
- },
- {
-  "category": "health",
-  "name": "Sexual Health Clinic, Oshawa",
-  "what": "Free testing and treatment for infections, and birth control help. Call to book. Oshawa Centre, 419 King St W, Suite 180.",
-  "phones": [
-   "905-433-8901",
-   "1-800-314-8533"
-  ],
-  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
-  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
-  "town": "Oshawa",
-  "open24": false,
-  "also": [],
-  "source": "Region of Durham",
-  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
-  "checked": "2026-12-29"
- },
- {
-  "category": "health",
-  "name": "Sexual Health Clinic, Pickering",
-  "what": "Free testing and treatment for infections, and birth control help. Call to book. 1355 Kingston Rd, Unit 14A.",
-  "phones": [
-   "905-420-8781"
-  ],
-  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
-  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
-  "town": "Pickering",
-  "open24": false,
-  "also": [],
-  "source": "Region of Durham",
-  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
-  "checked": "2026-12-29"
- },
- {
-  "category": "health",
-  "name": "Health Care Connect",
-  "what": "Sign up to be matched with a family doctor or nurse practitioner. You need an Ontario health card.",
-  "phones": [
-   "8-1-1"
-  ],
-  "website": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
-  "hours": "Open 24 hours",
-  "town": "All Durham",
-  "open24": true,
-  "also": [
-   "clinics"
-  ],
-  "source": "Government of Ontario",
-  "source_url": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
-  "checked": "2026-12-29"
- },
- {
-  "category": "health",
-  "name": "Your pharmacist",
-  "what": "Pharmacists can prescribe for some minor problems, like pink eye, cold sores and bladder infections. Free with a health card.",
-  "phones": [],
-  "website": "",
-  "hours": "Any pharmacy, no appointment",
-  "town": "All Durham",
-  "open24": false,
-  "also": [
-   "clinics"
-  ],
-  "source": "Lakeridge Health",
-  "source_url": "https://lakeridgehealth.on.ca/en/ourservices/resources/Cancer/What-to-Do-if-You-Do-Not-Have-a-Family-Doctor-or-Nurse-Practitioner.pdf",
   "checked": "2026-12-29"
  }
 ]
