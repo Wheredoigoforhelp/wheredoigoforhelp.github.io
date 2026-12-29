@@ -69,7 +69,8 @@
   "town": "All Durham",
   "open24": true,
   "also": [
-   "abuse"
+   "abuse",
+   "report"
   ],
   "source": "Durham Regional Police",
   "source_url": "https://drps.ca/about-us/specialty-units/911-communications/",
@@ -882,7 +883,7 @@
   "checked": "2026-12-29"
  },
  {
-  "category": "mental",
+  "category": "addiction",
   "name": "ConnexOntario",
   "what": "Finds mental health, addiction and gambling services near you. Call, or text the word CONNEX.",
   "phones": [
@@ -894,27 +895,30 @@
   "town": "All Durham",
   "open24": true,
   "also": [
-   "health"
+   "mental"
   ],
   "source": "ConnexOntario",
   "source_url": "https://connexontario.ca/",
   "checked": "2026-12-29"
  },
  {
-  "category": "mental",
+  "category": "addiction",
   "name": "Pinewood Centre",
-  "what": "Treatment for alcohol, drug and gambling problems, including with a mental health concern.",
+  "what": "Treatment, counselling and withdrawal support for alcohol, drug and gambling problems. 300 Centre St S, Oshawa.",
   "phones": [
    "905-721-4747",
    "1-888-881-8878"
   ],
   "website": "",
-  "hours": "",
+  "hours": "Phone support 24 hours",
   "town": "All Durham",
-  "open24": false,
-  "also": [],
-  "source": "Durham Police community resources",
-  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "open24": true,
+  "also": [
+   "mental",
+   "crisis"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://www.lakeridgehealth.on.ca/en/ourservices/resources/Cancer/Mental-health-supports-available-to-you-in-your-community.pdf",
   "checked": "2026-12-29"
  },
  {
@@ -1161,7 +1165,9 @@
   "hours": "",
   "town": "All Durham",
   "open24": false,
-  "also": [],
+  "also": [
+   "report"
+  ],
   "source": "Durham Police community resources",
   "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
   "checked": "2026-12-29"
@@ -1178,7 +1184,8 @@
   "town": "All Durham",
   "open24": false,
   "also": [
-   "abuse"
+   "abuse",
+   "report"
   ],
   "source": "Ontario seniors page",
   "source_url": "https://www.ontario.ca/seniors",
@@ -1234,6 +1241,373 @@
   "also": [],
   "source": "Central East Healthline",
   "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50445",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "addiction",
+  "name": "Rapid Access Addiction Medicine clinic (RAAM)",
+  "what": "Quick medical help for alcohol and opioid addiction. Walk in at Pinewood Centre, 300 Centre St S.",
+  "phones": [
+   "905-721-4747"
+  ],
+  "website": "https://www.lh.ca/our-services/mental-health-and-addictions/addictions-care/rapid-access-addiction-medicine-clinic-raam/",
+  "hours": "Walk in Mon, Tue and Thu, 9 to 11 am and 1 to 3:30 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://www.lh.ca/our-services/mental-health-and-addictions/addictions-care/rapid-access-addiction-medicine-clinic-raam/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "addiction",
+  "name": "National Overdose Response Service (NORS)",
+  "what": "If you are using drugs alone, someone will stay on the line and send help if you stop responding. No judgment.",
+  "phones": [
+   "1-888-688-6677",
+   "text:18886886677::1-888-688-6677"
+  ],
+  "website": "https://www.nors.ca",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "crisis"
+  ],
+  "source": "Health Canada",
+  "source_url": "https://www.canada.ca/en/health-canada/services/substance-use/get-help-with-substance-use.html",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "addiction",
+  "name": "John Howard Society, Project X-Change",
+  "what": "Free naloxone kits and safer drug use supplies. This number is the mobile team, which covers all of Durham.",
+  "phones": [
+   "905-440-5410"
+  ],
+  "website": "https://johnhoward.on.ca/durham/harm-reduction-services/",
+  "hours": "Mobile team weekdays, 5 to 10 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "John Howard Society of Durham",
+  "source_url": "https://johnhoward.on.ca/durham/harm-reduction-services/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "addiction",
+  "name": "AIDS Committee of Durham Region",
+  "what": "Support, education, naloxone training and safer drug use supplies. 115 Simcoe St S.",
+  "phones": [
+   "905-576-1445"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Durham Region opioids page",
+  "source_url": "https://www.durham.ca/opioids",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "grief",
+  "name": "Bereaved Families of Ontario, Durham Region",
+  "what": "Free one-on-one and phone support from people who have lost someone too. The focus is on families who have lost a child.",
+  "phones": [
+   "905-579-4293",
+   "1-800-387-4870"
+  ],
+  "website": "https://www.bfodurham.net",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "groups"
+  ],
+  "source": "Lakeridge Health grief list",
+  "source_url": "https://www.lh.ca/media/rsudhp0e/grief-and-bereavement-supports.pdf",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "grief",
+  "name": "VON Durham Hospice",
+  "what": "Grief and bereavement care, plus support for people with a serious illness and their caregivers.",
+  "phones": [
+   "905-240-4522",
+   "1-877-668-9414"
+  ],
+  "website": "https://www.vondurham.org",
+  "hours": "Weekdays, 8:30 am to 4:30 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "seniors",
+   "groups"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=51597",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "grief",
+  "name": "Hearth Place Cancer Support Centre",
+  "what": "Support for people living with cancer and their families, including programs after a death.",
+  "phones": [
+   "905-579-4833"
+  ],
+  "website": "https://hearthplace.org",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health",
+   "groups"
+  ],
+  "source": "Lakeridge Health grief list",
+  "source_url": "https://www.lh.ca/media/rsudhp0e/grief-and-bereavement-supports.pdf",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "grief",
+  "name": "Suicide Survivors Program",
+  "what": "Support for people who have lost someone to suicide. Central Connect at Lakeridge Health takes the referrals.",
+  "phones": [
+   "905-440-7534",
+   "1-833-392-7363"
+  ],
+  "website": "https://www.lh.ca/our-services/mental-health-and-addictions/distress-centre-durham/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "groups"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://www.lh.ca/our-services/mental-health-and-addictions/distress-centre-durham/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "groups",
+  "name": "WeConnect Mental Health and Wellness",
+  "what": "Support and coping skills groups for ages 16 and up, run by Community Care Durham. Formerly called COPE.",
+  "phones": [
+   "1-888-255-6680"
+  ],
+  "website": "https://www.communitycaredurham.on.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "mental"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=183738",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "groups",
+  "name": "Alcoholics Anonymous",
+  "what": "Free meetings across Durham for anyone who wants to stop drinking. The 1-877 line is answered 24 hours.",
+  "phones": [
+   "905-728-1020",
+   "1-877-404-5591"
+  ],
+  "website": "https://www.aadurham.org",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "addiction"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50039",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "groups",
+  "name": "Narcotics Anonymous",
+  "what": "Free meetings for anyone who wants to stop using drugs. Leave a message and someone will call back.",
+  "phones": [
+   "1-888-811-3887"
+  ],
+  "website": "https://www.cloana.org",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "addiction"
+  ],
+  "source": "211 community directory",
+  "source_url": "https://infobarrie.cioc.ca/record/OSH0366",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "groups",
+  "name": "Al-Anon and Alateen",
+  "what": "Free meetings for adults and teens affected by someone else's drinking.",
+  "phones": [
+   "1-888-425-2666",
+   "416-410-3809"
+  ],
+  "website": "https://al-anon.alateen.on.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "addiction",
+   "youth"
+  ],
+  "source": "Toronto Central Healthline",
+  "source_url": "https://www.torontocentralhealthline.ca/displayService.aspx?id=178346",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "groups",
+  "name": "Families for Addiction Recovery",
+  "what": "Free support from other parents if your child, of any age, is struggling with addiction.",
+  "phones": [
+   "1-855-377-6677"
+  ],
+  "website": "",
+  "hours": "Weekdays, 1 to 3 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "addiction"
+  ],
+  "source": "Health Canada",
+  "source_url": "https://www.canada.ca/en/health-canada/services/substance-use/get-help-with-substance-use.html",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Hate Reporting Program, Victim Services",
+  "what": "Report hate online, even if it may not be a crime. You can stay anonymous, and you do not have to go to the police.",
+  "phones": [],
+  "website": "https://victimservicesdurham.ca/antihate",
+  "hours": "Online any time",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "legal"
+  ],
+  "source": "Region of Durham",
+  "source_url": "https://www.durham.ca/news/posts/community-based-hate-reporting-program-and-tool-launched-in-durham-region/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Durham Regional Police, hate crimes",
+  "what": "To report a hate crime or incident that is not in progress. Press 0. If anyone is in danger, call 9-1-1.",
+  "phones": [
+   "905-579-1520",
+   "1-888-579-1520"
+  ],
+  "website": "https://www.drps.ca/community-safety-and-support/hate-crime",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Regional Police",
+  "source_url": "https://www.drps.ca/community-safety-and-support/hate-crime",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Durham Regional Crime Stoppers",
+  "what": "Give a tip about a crime without giving your name, by phone or online.",
+  "phones": [
+   "1-800-222-8477"
+  ],
+  "website": "https://durhamregionalcrimestoppers.ca/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [],
+  "source": "Durham Regional Police",
+  "source_url": "https://www.drps.ca/community-safety-and-support/crime-stoppers/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Canadian Anti-Fraud Centre",
+  "what": "Report a scam, fraud or identity theft, even if you did not lose money. If you did, call the police too.",
+  "phones": [
+   "1-888-495-8501"
+  ],
+  "website": "https://antifraudcentre-centreantifraude.ca/",
+  "hours": "Weekdays, 10 am to 4:45 pm. Online any time",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "money",
+   "seniors"
+  ],
+  "source": "Toronto Central Healthline",
+  "source_url": "https://torontocentralhealthline.ca/displayService.aspx?id=14040",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Canadian Human Trafficking Hotline",
+  "what": "Get help or report a concern about sex or labour trafficking. Confidential, in over 200 languages.",
+  "phones": [
+   "1-833-900-1010"
+  ],
+  "website": "https://www.canadianhumantraffickinghotline.ca/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "crisis",
+   "abuse"
+  ],
+  "source": "Government of Canada",
+  "source_url": "https://www.canada.ca/en/public-safety-canada/campaigns/human-trafficking/how-get-help.html",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Cybertip.ca",
+  "what": "Report online sexual exploitation of a child, or get help if a sexual picture of a young person has been shared.",
+  "phones": [
+   "1-866-658-9022"
+  ],
+  "website": "https://cybertip.ca/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "youth"
+  ],
+  "source": "Cybertip.ca",
+  "source_url": "https://cybertip.ca/en/report/taking-action/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "report",
+  "name": "Human Rights Legal Support Centre",
+  "what": "Free legal advice if you have been discriminated against at work, in housing or by a service.",
+  "phones": [
+   "1-866-625-5179",
+   "416-597-4900"
+  ],
+  "website": "https://hrlsc.on.ca/",
+  "hours": "Mon, Tue, Wed and Fri, 9 am to 5 pm. Thu, 2 to 5 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "legal"
+  ],
+  "source": "Toronto Central Healthline",
+  "source_url": "https://torontocentralhealthline.ca/displayService.aspx?id=13201",
   "checked": "2026-12-29"
  }
 ]
