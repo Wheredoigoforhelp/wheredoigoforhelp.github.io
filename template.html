@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>Where do I go for help?</title>
+<meta name="claude:search" content="A directory of help services in Durham Region, Ontario: crisis lines, shelters, food banks, money, legal, health, youth, seniors and newcomer services. People search or pick a need, then tap to call. Coral page with a row of people holding hands. Also: social services directory, community resources list.">
+<meta name="description" content="Free help in Durham Region, Ontario. Crisis lines, shelter, food, money, legal and health services, with phone numbers you can tap to call.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--coral:light-dark(#f58780,#a8433f);--wine:light-dark(#3d0f1b,#1d070d);--bg:light-dark(#fff,#240d14);--ink:light-dark(#3d0f1b,#ffece9);--soft:light-dark(#ffeae7,#3a1720);--line:light-dark(#f0c5c0,#5e2c37);--sun:#ffd25e;--onhero:light-dark(#3d0f1b,#fff);--btn:light-dark(#3d0f1b,#ffd25e);--onbtn:light-dark(#fff,#2a0a12);--mute:light-dark(#75505a,#d9b3b2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}h1,h2,h3{line-height:1.1;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 6px var(--wine)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#3d0f1b;padding:10px;z-index:9}
+.now{background:var(--wine);color:#fff}.now .w{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-block:8px}
+.now a{display:inline-flex;align-items:center;min-height:44px;gap:8px;text-decoration:none}.now b{font-size:22px;color:var(--sun)}.now i{font-style:normal}
+.now .leave{margin-left:auto;background:#fff;color:#3d0f1b;border-radius:8px;padding:0 16px;font-weight:600}
+.hero{background:var(--coral);color:var(--onhero)}.hero .w{padding-block:clamp(28px,5vw,56px) 20px}
+h1{font-size:clamp(36px,7vw,64px);font-weight:800;letter-spacing:-.02em}.hero p{font-size:clamp(18px,2.4vw,21px);max-width:38ch;margin:12px 0 22px}
+.find{display:flex;flex-wrap:wrap;gap:10px;max-width:820px}.find input[type=search],.find select{font:inherit;height:54px;border:0;border-radius:10px;padding:0 16px;background:#fff;color:#3d0f1b;color-scheme:light}
+.find input[type=search]{flex:1 1 280px}.find select{flex:1 1 170px}
+.tick{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}.tick input{width:24px;height:24px;accent-color:#3d0f1b}
+.people{display:block;width:100%;height:clamp(110px,20vw,214px)}
+@media(max-width:560px){.now .w{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:4px 8px}.now a{flex-direction:column;align-items:flex-start;gap:0;justify-content:center;font-size:13px;line-height:1.2}.now b{font-size:20px}.now i{display:none}.now .leave{font-size:15px;padding:0 10px;align-items:center}.hero .w{padding-block:22px 10px}.hero p{margin:8px 0 14px}}
+</style>
+<a class="skip" href="#needs">Skip to the list of help</a>
+<div class="now"><div class="w"><a href="tel:911"><b>9-1-1</b><span>Emergency</span></a><a href="tel:988"><b>9-8-8</b><span>Suicide crisis<i>, call or text</i></span></a><a href="tel:211"><b>2-1-1</b><span>Other help<i>, 24 hours</i></span></a><a class="leave" id="leave" href="https://weather.gc.ca/" rel="noreferrer"><span>Leave<i> this site</i></span></a></div></div>
+<header class="hero"><div class="w"><h1>Where do I go for help?</h1><p>Free and low-cost help in Durham Region. Pick what you need, then tap a number to call.</p>
+<form class="find" id="find" role="search"><input type="search" id="q" placeholder="Search, for example: rent" aria-label="Search for help" autocomplete="off"><select id="town" aria-label="Town"><option value="">All of Durham</option>{{TOWNS}}</select><label class="tick" for="day"><input type="checkbox" id="day">Open 24 hours</label></form></div>
+{{PEOPLE}}</header>
+<style>
+.needs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px;padding-block:32px 8px}
+.needs a{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center;background:var(--soft);border-radius:12px;padding:16px;text-decoration:none}
+.needs a:hover{background:var(--coral);color:var(--onhero)}.needs b{font-size:19px;line-height:1.2}.needs span{grid-column:2;font-size:15px}.needs svg{grid-row:1/3;width:36px;height:36px}
+svg path{vector-effect:none}.needs svg,h2 svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:560px){.needs{grid-template-columns:1fr 1fr;gap:10px;padding-top:22px}.needs a{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:14px}.needs b{font-size:17px}.needs span{display:none}}
+</style>
+<main class="w"><nav class="needs" id="needs" aria-label="What do you need?">{{NAV}}</nav>
+<style>
+.sec{padding-top:44px}h2{display:flex;align-items:center;gap:12px;font-size:clamp(26px,4vw,34px);font-weight:800;margin-bottom:16px}h2 svg{width:36px;height:36px;flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:18px}h3{font-size:20px;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:14px}.meta li{background:var(--soft);border-radius:6px;padding:3px 9px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.acts a{display:inline-flex;align-items:center;min-height:46px;border-radius:9px;padding:0 15px;font-weight:600;text-decoration:none;white-space:nowrap}
+.call{background:var(--btn);color:var(--onbtn)}.txt,.call~.call,.web{background:none;color:var(--ink);border:1.5px solid currentColor}
+.src{font-size:13px;color:var(--mute)}.also{margin-top:14px}.note{background:var(--sun);color:#3d0f1b;border-radius:10px;padding:12px 16px;margin-bottom:16px;max-width:75ch}
+.status{padding-top:24px;font-size:19px;font-weight:600}.none{background:var(--soft);border-radius:12px;padding:20px;margin-top:16px}
+footer{background:var(--wine);color:#fff;margin-top:64px}footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px;padding-block:40px}footer h2{font-size:21px;margin-bottom:8px}
+</style>
+<p class="status" id="status" role="status" hidden></p><div class="none" id="none" hidden>Nothing here matches. Call <a href="tel:211">2-1-1</a>, free, any time, and someone will help you look.</div>
+{{SECS}}</main>
+<footer><div class="w"><div><h2>About this list</h2><p>{{COUNT}} services in and around Durham Region. Last checked {{LATEST}}. Hours and rules change, so call before you go.</p></div><div><h2>Something wrong or missing?</h2><p>Email <a href="mailto:info@wheredoigoforhelp.org">info@wheredoigoforhelp.org</a> and we will fix it.</p></div><div><h2>Please note</h2><p>This site is independent. It is not a crisis service and is not run by any of the organizations listed.</p></div></div></footer>
+<script>{
+const $=i=>document.getElementById(i),q=$('q'),town=$('town'),day=$('day'),cards=[...document.querySelectorAll('.card')];
+const syn={hungry:'food',homeless:'shelter',suicide:'crisis',lawyer:'legal',eviction:'rent',rent:'tenant',bills:'bill',heat:'heat',doctor:'health',drugs:'drug',disabled:'disability',welfare:'ontario works',odsp:'disability support',ow:'ontario works'};
+for(const c of cards)c.txt=(' '+[...c.querySelectorAll('h3,p:not(.src),.meta,.acts')].map(x=>x.textContent).join(' ')+' '+c.closest('.sec').querySelector('h2').textContent).toLowerCase().replace(/[^a-z0-9à-ÿ']+/g,' ');
+const has=(c,w)=>c.txt.includes(' '+w);
+const run=()=>{const words=q.value.toLowerCase().split(/[^a-z0-9à-ÿ']+/).filter(Boolean),on=words.length||town.value||day.checked;let n=0;
+for(const c of cards){const ok=words.every(w=>has(c,w)||(syn[w]&&has(c,syn[w])))&&(!town.value||c.dataset.town==='All Durham'||c.dataset.town.includes(town.value))&&(!day.checked||c.dataset.day==='1');c.hidden=!ok;n+=ok}
+for(const s of document.querySelectorAll('.sec')){s.hidden=!s.querySelector('.card:not([hidden])');const a=s.querySelector('.also');if(a)a.hidden=!!on}
+$('needs').hidden=!!on;$('status').hidden=!on||!n;$('none').hidden=!!n;$('status').textContent=n+(n===1?' service':' services')+' found'};
+q.oninput=town.onchange=day.onchange=run;
+$('find').onsubmit=e=>{e.preventDefault();run();($('none').hidden?$('status'):$('none')).scrollIntoView()};
+$('leave').onclick=e=>{if(/wheredoigoforhelp\.org$|github\.io$/.test(location.hostname)){e.preventDefault();location.replace($('leave').href)}};
+addEventListener('pageshow',run);
+}</script>
+<script type="module">const h=self.claude?.hot;h?.snapshot(()=>({q:document.getElementById('q').value,t:document.getElementById('town').value,d:document.getElementById('day').checked}));h?.ready(d=>{if(!d||d.q===undefined)return;document.getElementById('q').value=d.q;document.getElementById('town').value=d.t;document.getElementById('day').checked=d.d;document.getElementById('q').dispatchEvent(new Event('input'))})</script>
+</body>
+</html>

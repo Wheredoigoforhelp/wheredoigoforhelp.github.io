@@ -1,0 +1,1166 @@
+[
+ {
+  "category": "crisis",
+  "name": "9-8-8 Suicide Crisis Helpline",
+  "what": "Call or text if you are thinking about suicide, or worried about someone who is. Free, in English and French.",
+  "phones": [
+   "9-8-8",
+   "text:988"
+  ],
+  "website": "https://988.ca/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Region crisis page",
+  "source_url": "https://www.durham.ca/health-and-wellness/mental-health/crisis-and-suicide-prevention/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "Distress Centre Durham",
+  "what": "Trained volunteers who listen, help you through a crisis and point you to local help.",
+  "phones": [
+   "905-430-2522",
+   "1-800-452-0688"
+  ],
+  "website": "https://www.lh.ca/our-services/mental-health-and-addictions/distress-centre-durham/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Region crisis page",
+  "source_url": "https://www.durham.ca/health-and-wellness/mental-health/crisis-and-suicide-prevention/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "Durham Mental Health Services crisis line",
+  "what": "For people 16 and over in crisis and those supporting them. A mobile team may be able to come to you.",
+  "phones": [
+   "905-666-0483",
+   "1-800-742-1890"
+  ],
+  "website": "https://www.lh.ca/our-services/mental-health-and-addictions/durham-mental-health-services/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Region crisis page",
+  "source_url": "https://www.durham.ca/health-and-wellness/mental-health/crisis-and-suicide-prevention/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "Kids Help Phone",
+  "what": "For kids, teens and young adults. Call, or text the word CONNECT. Free and confidential.",
+  "phones": [
+   "1-800-668-6868",
+   "text:686868:CONNECT"
+  ],
+  "website": "https://kidshelpphone.ca/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "youth",
+   "mental"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "310-COPE crisis line",
+  "what": "Crisis support for Durham residents under 18 and their families.",
+  "phones": [
+   "1-855-310-2673"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "youth"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "Prideline Durham",
+  "what": "Emotional support and referrals for 2SLGBTQ+ people. Outside these hours, call Distress Centre Durham.",
+  "phones": [
+   "1-855-877-7433"
+  ],
+  "website": "",
+  "hours": "6 pm to 10 pm daily",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
+  "name": "Métis Nation of Ontario crisis line",
+  "what": "Mental health and addictions crisis line for Métis people in Ontario.",
+  "phones": [
+   "1-877-767-7572"
+  ],
+  "website": "https://www.metisnation.org/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Assaulted Women's Helpline",
+  "what": "Anonymous counselling, support and referrals for women anywhere in Ontario.",
+  "phones": [
+   "1-866-863-0511"
+  ],
+  "website": "https://www.awhl.org/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [],
+  "source": "Durham Region resource list",
+  "source_url": "https://www.durham.ca/en/living-here/resources/Documents/Housing-Shelters-and-Homelessness/CommunityResources_WomenExperiencingViolenceorAbuse.pdf",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "The Denise House",
+  "what": "Shelter and support for women and children leaving abuse.",
+  "phones": [
+   "1-800-263-3725"
+  ],
+  "website": "https://thedenisehouse.com",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters page",
+  "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Herizon House",
+  "what": "Shelter and support for women and children leaving abuse.",
+  "phones": [
+   "1-866-437-4066"
+  ],
+  "website": "http://www.herizonhouse.com/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters page",
+  "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Bethesda House",
+  "what": "Shelter and support for women and children leaving abuse.",
+  "phones": [
+   "1-800-338-3397"
+  ],
+  "website": "https://bethesdahouse.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters page",
+  "source_url": "https://www.durham.ca/en/living-here/emergency-shelters.aspx",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Y's WISH Shelter (YWCA Durham)",
+  "what": "Shelter and support for women and children leaving abuse.",
+  "phones": [
+   "1-888-576-2997"
+  ],
+  "website": "https://ywcadurham.org/services/wish-shelter/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police partner violence page",
+  "source_url": "https://www.drps.ca/ipv",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Durham Rape Crisis Centre",
+  "what": "Crisis and support line for anyone who has experienced sexual violence, recently or long ago.",
+  "phones": [
+   "905-668-9200"
+  ],
+  "website": "https://www.drcc.ca",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "crisis"
+  ],
+  "source": "Ontario Tech off-campus services",
+  "source_url": "https://usgc.ontariotechu.ca/human-rights/student-sexual-violence/off-campus-services.php",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Victim Services of Durham Region",
+  "what": "Safety planning, emotional support and referrals for victims of crime or trauma.",
+  "phones": [
+   "905-721-4226"
+  ],
+  "website": "https://www.victimservicesdurham.ca",
+  "hours": "Business hours",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police sexual assault support page",
+  "source_url": "https://www.drps.ca/pages/sexual-assault-support-information/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
+  "name": "Cornerstone, for men",
+  "what": "Shelter for single men and men with children, including men leaving abuse.",
+  "phones": [
+   "905-433-0254",
+   "1-844-433-0254"
+  ],
+  "website": "http://www.cornerstonedurham.com/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Region of Durham Street Outreach",
+  "what": "The first call if you have nowhere to stay, or you see someone who needs shelter. Email homelesshelp@durham.ca.",
+  "phones": [
+   "3-1-1:5510",
+   "1-800-372-1102:5510"
+  ],
+  "website": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region homelessness page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Doors of Compassion shelter intake",
+  "what": "One intake number for emergency shelters in Ajax and Whitby. Some sites take pets, so ask.",
+  "phones": [
+   "365-885-3173"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Cornerstone",
+  "what": "Emergency shelter for single men, men with children and couples with children, plus a program for people over 55 with medical needs. 133 Simcoe St S.",
+  "phones": [
+   "905-433-0254",
+   "1-844-433-0254"
+  ],
+  "website": "http://www.cornerstonedurham.com/",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Muslim Welfare Home",
+  "what": "Shelter for single women, and women with sons under 12. 425 Dundas St E.",
+  "phones": [
+   "905-665-0424",
+   "1-866-666-1115"
+  ],
+  "website": "https://www.muslimwelfare.com",
+  "hours": "",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "abuse"
+  ],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Durham Youth Services",
+  "what": "Shelter for ages 16 to 24. 82 Kings Crescent.",
+  "phones": [
+   "905-239-9477"
+  ],
+  "website": "https://durhamyouth.com",
+  "hours": "",
+  "town": "Ajax",
+  "open24": false,
+  "also": [
+   "youth"
+  ],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "North House",
+  "what": "Help with housing and getting around for people in north Durham.",
+  "phones": [
+   "289-640-1929",
+   "1-877-406-8723"
+  ],
+  "website": "",
+  "hours": "Weekdays, business hours",
+  "town": "Brock, Scugog, Uxbridge",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Do Unto Others warming centre, Oshawa",
+  "what": "Overnight warm space for ages 18 and up. Pets welcome. 454 Simcoe St S.",
+  "phones": [
+   "905-213-9580"
+  ],
+  "website": "",
+  "hours": "Winter only, to March 31. 2 pm to 8 am",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Cornerstone Out of the Cold",
+  "what": "Overnight cots for ages 18 and up. 121 Simcoe St S.",
+  "phones": [
+   "905-433-0254:2280"
+  ],
+  "website": "",
+  "hours": "Winter only, to March 31. 10 pm to 7 am",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Do Unto Others warming centre, Bowmanville",
+  "what": "Overnight warm space for ages 18 and up. Pets welcome. 181 Liberty St S.",
+  "phones": [
+   "289-671-5708"
+  ],
+  "website": "",
+  "hours": "Winter only, to March 31. 8 pm to 9:30 am",
+  "town": "Clarington",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Forest Brook Community Church warming centre",
+  "what": "Overnight cots for ages 18 and up. 60 Kearney Dr.",
+  "phones": [
+   "365-885-0303"
+  ],
+  "website": "",
+  "hours": "Winter only, to March 31. 10 pm to 7 am",
+  "town": "Ajax",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Doors of Compassion warming centre",
+  "what": "Overnight warm space for ages 18 and up. Pets welcome. 101 Consumer Rd.",
+  "phones": [
+   "365-789-4204"
+  ],
+  "website": "",
+  "hours": "Winter only, to March 31. 8:30 pm to 8:30 am",
+  "town": "Whitby",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region shelters and warming page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Feed the Need in Durham food finder",
+  "what": "Search for the food bank or meal program nearest you.",
+  "phones": [],
+  "website": "https://feedtheneedindurham.ca/find-food",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Salvation Army, Ajax",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-427-7123"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Ajax",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "St. Paul's on the Hill",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-839-9537"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Pickering",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Salvation Army, Whitby",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-430-3454"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Whitby",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Saint Andrews Community Foodbank",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-668-4022"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Whitby",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Westminster United Church",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-723-6442"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Whitby",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "All Saints Church",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-668-5101"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Whitby",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Simcoe Hall Settlement House",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-728-7525"
+  ],
+  "website": "https://simcoehall.com/",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Salvation Army, Oshawa",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-723-7422"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "St. Peter's",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-728-8080"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Salvation Army, Bowmanville",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-623-2185"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Clarington",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "St. Vincent de Paul, Bowmanville",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-623-6371"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Clarington",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Clarington East Food Bank, Newcastle",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-987-1418"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Clarington",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Operation Scugog",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-985-3087"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Scugog",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Loaves and Fishes",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "905-852-6262"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Uxbridge",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "The Nourish and Develop Foundation, Cannington",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "705-432-2444"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Brock",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Brock Community Food Bank",
+  "what": "Food bank. Call first to ask about hours and what to bring.",
+  "phones": [
+   "705-426-1771"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Brock",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region food supports page",
+  "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "Ontario Works",
+  "what": "Money for food and housing if you have little or no income. You can also ask about emergency assistance.",
+  "phones": [
+   "1-888-999-1142"
+  ],
+  "website": "https://www.ontario.ca/page/ontario-works",
+  "hours": "Weekdays, 8:30 am to 5 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region Ontario Works page",
+  "source_url": "https://www.durham.ca/living-here/ontario-works-social-assistance/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "Ontario Disability Support Program",
+  "what": "Income support for adults with a disability who are in financial need. Oshawa office, 850 King St W.",
+  "phones": [
+   "905-440-1030",
+   "1-800-722-1196"
+  ],
+  "website": "https://www.ontario.ca/page/ontario-disability-support-program",
+  "hours": "Weekdays, 8:30 am to 5 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=166531",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "Housing Stability Program",
+  "what": "Can help with overdue rent, heat or power bills, last month's rent or moving costs, if you qualify.",
+  "phones": [
+   "905-666-6239:1803"
+  ],
+  "website": "https://www.durham.ca/living-here/living-with-low-income/housing-outreach-eviction-prevention-and-utility-and-rent-arrears-resources/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "shelter"
+  ],
+  "source": "Durham Region rent and utility help page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/housing-outreach-eviction-prevention-and-utility-and-rent-arrears-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "Free help filing your taxes",
+  "what": "Filing a return can unlock benefits, even with no income. See the list of free local clinics.",
+  "phones": [],
+  "website": "https://www.durham.ca/living-here/living-with-low-income/file-your-taxes/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region low income page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "ID and Benefits Access Hubs",
+  "what": "Help replacing lost ID and applying for benefits.",
+  "phones": [],
+  "website": "https://www.durham.ca/living-here/affordability-help-hub/id-and-benefits-access-hubs/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region low income page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "money",
+  "name": "Benefits Wayfinder",
+  "what": "Answer a few questions to see which benefits you may be missing.",
+  "phones": [],
+  "website": "https://benefitswayfinder.org/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region low income page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "ConnexOntario",
+  "what": "Finds mental health, addiction and gambling services near you. Call, or text the word CONNEX.",
+  "phones": [
+   "1-866-531-2600",
+   "text:247247:CONNEX"
+  ],
+  "website": "https://connexontario.ca/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "health"
+  ],
+  "source": "ConnexOntario",
+  "source_url": "https://connexontario.ca/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "Pinewood Centre",
+  "what": "Treatment for alcohol, drug and gambling problems, including with a mental health concern.",
+  "phones": [
+   "905-721-4747",
+   "1-888-881-8878"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "Canadian Mental Health Association Durham",
+  "what": "Mental health services and support in the community.",
+  "phones": [
+   "905-436-8760"
+  ],
+  "website": "https://durham.cmha.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "Catholic Family Services of Durham",
+  "what": "Counselling for individuals, couples and families of any belief.",
+  "phones": [
+   "905-725-3513",
+   "1-877-282-8932"
+  ],
+  "website": "https://www.cfsdurham.com",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=50267",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "Family Services Durham",
+  "what": "Counselling for individuals, couples and families.",
+  "phones": [
+   "905-666-6240"
+  ],
+  "website": "https://www.durham.ca/living-here/counselling/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "mental",
+  "name": "DMHS Aboriginal Services",
+  "what": "Services for First Nations, Inuit and Métis youth and adults.",
+  "phones": [
+   "905-666-0831"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Health811",
+  "what": "Talk to a registered nurse about any health question, free.",
+  "phones": [
+   "8-1-1"
+  ],
+  "website": "https://health811.ontario.ca",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [],
+  "source": "Government of Ontario",
+  "source_url": "https://ontario.ca/page/mental-health-services",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Durham Community Health Centre",
+  "what": "Primary care, wellness and health programs, with a focus on people who face barriers to care. Formerly Carea.",
+  "phones": [
+   "1-877-227-3217"
+  ],
+  "website": "https://www.durhamchc.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/printService.aspx?id=185733",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Dental help for kids and seniors",
+  "what": "Free dental programs for children and seniors with lower incomes.",
+  "phones": [],
+  "website": "https://www.durham.ca/health-and-wellness/dental-and-oral-health/",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "seniors"
+  ],
+  "source": "Durham Region low income page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "legal",
+  "name": "Durham Community Legal Clinic",
+  "what": "Free legal help for people with low income: tenant rights, social assistance appeals and more. No criminal or family law.",
+  "phones": [
+   "905-728-7321",
+   "1-888-297-2202"
+  ],
+  "website": "https://www.durhamcommunitylegalclinic.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Region legal clinic page",
+  "source_url": "https://www.durham.ca/living-here/living-with-low-income/durham-community-legal-clinic/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "legal",
+  "name": "Legal Aid Ontario",
+  "what": "Help with criminal, family and other legal problems if you qualify. Over 300 languages.",
+  "phones": [
+   "1-800-668-8258"
+  ],
+  "website": "https://www.legalaid.on.ca",
+  "hours": "Weekdays, 8 am to 5 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Legal Aid Ontario",
+  "source_url": "https://www.legalaid.on.ca/other-ways-we-can-help",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "legal",
+  "name": "Luke's Place",
+  "what": "Free family law advice and support for women leaving abuse.",
+  "phones": [
+   "905-728-0978:235",
+   "1-866-516-3116:235"
+  ],
+  "website": "https://lukesplace.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "abuse"
+  ],
+  "source": "Community Legal Education Ontario",
+  "source_url": "https://www.cleo.on.ca/en/publications/famlaw/domestic-violence-resources",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "youth",
+  "name": "The Refuge",
+  "what": "Food, housing help, life skills and education for ages 16 to 26. 300 Court St.",
+  "phones": [
+   "905-404-2420"
+  ],
+  "website": "https://refugeoutreach.com/programs",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "youth",
+  "name": "Kinark child and youth intake",
+  "what": "The front door to child and youth mental health services in Durham.",
+  "phones": [
+   "1-888-454-6275"
+  ],
+  "website": "https://www.kinark.on.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "youth",
+  "name": "Frontenac Youth Services",
+  "what": "Mental health support for ages 12 to 18 and their families.",
+  "phones": [
+   "1-888-579-5914"
+  ],
+  "website": "https://frontenacyouthservices.org",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "mental"
+  ],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "youth",
+  "name": "LGBT YouthLine",
+  "what": "Peer support and referrals for ages 29 and under, across Ontario.",
+  "phones": [
+   "1-800-268-9688"
+  ],
+  "website": "https://www.youthline.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "youth",
+  "name": "Durham Children's Aid Society",
+  "what": "Call if you are worried about the safety of a child or teen.",
+  "phones": [
+   "905-433-1551"
+  ],
+  "website": "https://www.durhamcas.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Durham Police community resources",
+  "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "seniors",
+  "name": "Seniors Safety Line",
+  "what": "For older adults facing abuse or neglect. Free and confidential, in more than 200 languages.",
+  "phones": [
+   "1-866-299-1011"
+  ],
+  "website": "https://www.ontario.ca/seniors",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "abuse"
+  ],
+  "source": "Ontario seniors page",
+  "source_url": "https://www.ontario.ca/seniors",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "seniors",
+  "name": "Community Care Durham",
+  "what": "Meals on Wheels, rides, friendly visits and other help to stay at home.",
+  "phones": [
+   "1-888-255-6680",
+   "905-668-6223"
+  ],
+  "website": "https://www.communitycaredurham.on.ca",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "food"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50417",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "seniors",
+  "name": "A Friendly Voice",
+  "what": "A phone line for people 55 and over who would like a chat.",
+  "phones": [
+   "1-855-892-9992"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Ontario guide for seniors",
+  "source_url": "https://www.ontario.ca/document/guide-programs-and-services-seniors/home-and-community-support-services",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "newcomers",
+  "name": "Community Development Council Durham",
+  "what": "Settlement help for newcomers: housing, work, school, health care and paperwork. Free. 458 Fairall St, Unit 4, Ajax.",
+  "phones": [
+   "905-686-2661:218",
+   "1-877-761-1155"
+  ],
+  "website": "https://www.cdcd.org",
+  "hours": "Weekdays, 8:30 am to 4:30 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50445",
+  "checked": "2026-12-29"
+ }
+]
