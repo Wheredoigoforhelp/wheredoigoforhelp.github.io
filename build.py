@@ -6,9 +6,13 @@ C=[('crisis','In crisis','Someone to talk to right now','M4 13a8 8 0 0 1 16 0M4 
 ('shelter','A place to stay','Shelters, warming centres, housing','M3 12l9-8 9 8M6 10v10h12V10M10 20v-6h4v6'),
 ('food','Food','Food banks and meals','M4 11h16a8 8 0 0 1-16 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4M8 20h8'),
 ('money','Money and bills','Income, rent, benefits, taxes','M3 6h18v12H3zM12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M6 12h.01M18 12h.01'),
-('mental','Mental health and addiction','Counselling and treatment','M12 20s-8-4.500-8-10.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8 2.500C20 15.500 12 20 12 20z'),
+('mental','Mental health','Counselling and support','M12 20s-8-4.500-8-10.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8 2.500C20 15.500 12 20 12 20z'),
+('addiction','Addiction','Treatment, detox, naloxone','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7M5.700 5.700l3.800 3.800M14.500 14.500l3.800 3.800M18.300 5.700l-3.800 3.800M9.500 14.500l-3.800 3.800'),
+('grief','Grief and loss','After a death','M12 21V11M12 11c-4 0-6-2.500-6-7 2.500 0 4 .8 6 3 2-2.200 3.500-3 6-3 0 4.500-2 7-6 7M12 18c-2.500 0-4.500-1-5-3.500M12 18c2.500 0 4.500-1 5-3.500'),
+('groups','Support groups','People who have been there','M8 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M16 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5M3 19c0-3.500 2-6 5-6s5 2.500 5 6M13.500 13.700c.7-.5 1.500-.7 2.500-.7 3 0 5 2.500 5 6'),
 ('health','Health care','Nurses, clinics, dental','M9 3h6v6h6v6h-6v6H9v-6H3V9h6z'),
 ('legal','Legal help','Tenant rights, family law, appeals','M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z'),
+('report','Report a crime','Hate, tips, scams','M4 10v4h3l8 5V5l-8 5zM18.500 9a4.500 4.500 0 0 1 0 6M8 14.500l1.500 5'),
 ('youth','Kids and youth','Help for young people','M12 3l2.700 5.600 6.300.900-4.500 4.300 1 6.200-5.500-3-5.500 3 1-6.200L3 9.500l6.300-.900z'),
 ('seniors','Seniors','Meals, rides, company, safety','M7 21V8a4 4 0 0 1 8 0v1M16 13a3 3 0 1 0 0 6 3 3 0 0 0 0-6'),
 ('newcomers','Newcomers','Settling in Durham','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18')]
@@ -17,7 +21,7 @@ ico=lambda d:f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>
 def phone(p,name):
     if p.startswith('text:'):
         x=p.split(':');n=x[1];w=x[2] if len(x)>2 else ''
-        return f'<a class="call txt" href="sms:{n}">Text {w+" to " if w else ""}{n}</a>'
+        return f'<a class="call txt" href="sms:{n}">Text {w+" to " if w else ""}{x[3] if len(x)>3 else n}</a>'
     n,_,x=p.partition(':');d=n.replace('-','')
     return f'<a class="call" href="tel:{"+1" if len(d)==10 else "+" if len(d)==11 else ""}{d}{","+x if x else ""}">Call {n}{" ext. "+x if x else ""}</a>'
 def date(s): 
