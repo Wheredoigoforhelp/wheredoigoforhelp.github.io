@@ -2371,5 +2371,344 @@
   "source": "Durham Regional Police",
   "source_url": "https://www.drps.ca/community-safety-and-support/community-resources/",
   "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Virtual Urgent Care",
+  "what": "See a nurse practitioner by phone or video the same day. Free, and you do not need a health card.",
+  "phones": [
+   "1-888-684-1999",
+   "905-723-0036"
+  ],
+  "website": "https://www.virtualcareontario.ca",
+  "hours": "Every day, 1 to 9 pm",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=208515",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Bowmanville Urgent Care Clinic",
+  "what": "Same-day care for minor illnesses and injuries. 222 King St E, Suite 1104.",
+  "phones": [
+   "905-623-6458"
+  ],
+  "website": "https://www.bowmanvillehealthcentre.ca",
+  "hours": "Weekdays, 9 am to 8 pm. Weekends, 10 am to 4 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50131",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Clarington Urgent Care Clinic",
+  "what": "Same-day care for minor illnesses and injuries. Inside Walmart, 2320 Hwy 2, Bowmanville. Bring your health card.",
+  "phones": [
+   "905-697-1466"
+  ],
+  "website": "",
+  "hours": "Weekdays, 9 am to 5 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=179191",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Valleyview, Courtice",
+  "what": "Walk-in clinic. 1656 Nash Rd, Unit 3.",
+  "phones": [
+   "905-674-1447"
+  ],
+  "website": "https://valleyviewmedical.ca/",
+  "hours": "Weekdays, 9 am to 7 pm. Weekends, 10 am to 3 pm",
+  "town": "Clarington",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Valleyview Medical Centre",
+  "source_url": "https://valleyviewmedical.ca/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Glazier Medical Centre",
+  "what": "Walk-in clinic. 11 Gibb St.",
+  "phones": [
+   "905-579-1212"
+  ],
+  "website": "https://glaziermedical.com/",
+  "hours": "Mon to Thu, 8:30 am to 5 pm. Fri, 8:30 am to 1 pm. Sat, 9 am to 4 pm. Sun and holidays, 12 to 4 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Glazier Medical Centre",
+  "source_url": "https://glaziermedical.com/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Simcoe Medical Centre",
+  "what": "Walk-in clinic. 1487 Simcoe St N, Unit 1.",
+  "phones": [
+   "905-240-7621"
+  ],
+  "website": "",
+  "hours": "Mon to Thu, 8:30 am to 8 pm. Fri, 8:30 am to 5 pm. Sat, 10 am to 3 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=223383",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Taunton Health Centre urgent care",
+  "what": "Same-day care for minor illnesses and injuries. 1290 Keith Ross Dr. Part of the Oshawa Clinic.",
+  "phones": [
+   "905-723-8551"
+  ],
+  "website": "https://www.oshawaclinic.com/",
+  "hours": "Weekdays, 9 am to 8 pm. Weekends, 9 am to 3 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=51521",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Valleyview, Oshawa",
+  "what": "Walk-in clinic. 991 Taunton Rd E, Unit B3.",
+  "phones": [
+   "905-367-5402"
+  ],
+  "website": "https://valleyviewmedical.ca/",
+  "hours": "Weekdays, 9 am to 7 pm. Weekends, 10 am to 3 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Valleyview Medical Centre",
+  "source_url": "https://valleyviewmedical.ca/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Family Care Medical Centre",
+  "what": "Same-day care for minor illnesses and injuries. 3050 Garden St, Suite 104.",
+  "phones": [
+   "905-430-5305"
+  ],
+  "website": "",
+  "hours": "Weekdays, 8 am to 8 pm. Sat, 8 am to 2 pm. Sun, 8 am to 4 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50632",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "North Whitby Medical Centre",
+  "what": "Same-day care for minor illnesses and injuries. 3975 Garden St. May close early once the day is full.",
+  "phones": [
+   "905-430-2400"
+  ],
+  "website": "",
+  "hours": "Mon to Thu, 8 am to 8 pm. Fri, 8 am to 4 pm. Weekends and holidays, 9 am to 4 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=51063",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Valleyview, Whitby",
+  "what": "Walk-in clinic. 1916 Dundas St E, Unit 6.",
+  "phones": [
+   "905-434-1662"
+  ],
+  "website": "https://valleyviewmedical.ca/",
+  "hours": "Mon to Thu, 9 am to 7 pm. Fri, 9 am to 5 pm. Sat, 9 am to 2 pm. Sun, 9 am to 1 pm",
+  "town": "Whitby",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Valleyview Medical Centre",
+  "source_url": "https://valleyviewmedical.ca/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Westney Heights Medical Centre",
+  "what": "Same-day care for minor illnesses and injuries. 15 Westney Rd N, Unit 2.",
+  "phones": [
+   "905-428-8055"
+  ],
+  "website": "",
+  "hours": "Mon and Thu, 8 am to 6 pm. Tue, Wed and Fri, 8 am to 4 pm. Weekends, 8 am to 4 pm",
+  "town": "Ajax",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=51650",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Pickering First Place Medical Clinic",
+  "what": "Walk-in clinic. 1550 Kingston Rd. Closed Wednesdays. Call about Thursdays.",
+  "phones": [
+   "905-420-7835"
+  ],
+  "website": "https://pickeringclinic.com",
+  "hours": "Mon, 10 am to 6 pm. Tue, 10 am to 4 pm. Fri, 11 am to 6 pm. Sat, 10 am to 2 pm",
+  "town": "Pickering",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "ERstat clinic directory",
+  "source_url": "https://erstat.ca/clinics/on/pickering-first-place-medical-clinic",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Children's After Hours Clinic",
+  "what": "Walk-in clinic for children. In the IDA Pharmacy, 2460 Brock Rd.",
+  "phones": [
+   "905-427-1445"
+  ],
+  "website": "",
+  "hours": "Wed, 5:30 to 7:30 pm. Sun, 10 am to noon",
+  "town": "Pickering",
+  "open24": false,
+  "also": [
+   "health",
+   "youth"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50341",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "clinics",
+  "name": "Medical Associates of Port Perry",
+  "what": "Same-day clinic for minor illnesses and injuries. 462 Paxton St. Call first to ask how to get a spot.",
+  "phones": [
+   "905-985-2895"
+  ],
+  "website": "https://portperrymedical.ca",
+  "hours": "Weekdays, 5 to 8 pm. Weekends, 9 am to noon",
+  "town": "Scugog",
+  "open24": false,
+  "also": [
+   "health"
+  ],
+  "source": "Central East Healthline",
+  "source_url": "https://centraleasthealthline.ca/displayService.aspx?id=50986",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Sexual Health Clinic, Oshawa",
+  "what": "Free testing and treatment for infections, and birth control help. Call to book. Oshawa Centre, 419 King St W, Suite 180.",
+  "phones": [
+   "905-433-8901",
+   "1-800-314-8533"
+  ],
+  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "Region of Durham",
+  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Sexual Health Clinic, Pickering",
+  "what": "Free testing and treatment for infections, and birth control help. Call to book. 1355 Kingston Rd, Unit 14A.",
+  "phones": [
+   "905-420-8781"
+  ],
+  "website": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "hours": "Mon to Thu, 8:30 am to 6 pm. Fri, 8:30 am to 4:30 pm",
+  "town": "Pickering",
+  "open24": false,
+  "also": [],
+  "source": "Region of Durham",
+  "source_url": "https://www.durham.ca/health-and-wellness/sexual-health-and-clinics/clinic-appointments-and-services/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Health Care Connect",
+  "what": "Sign up to be matched with a family doctor or nurse practitioner. You need an Ontario health card.",
+  "phones": [
+   "8-1-1"
+  ],
+  "website": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "clinics"
+  ],
+  "source": "Government of Ontario",
+  "source_url": "https://www.ontario.ca/page/find-family-doctor-or-nurse-practitioner",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "health",
+  "name": "Your pharmacist",
+  "what": "Pharmacists can prescribe for some minor problems, like pink eye, cold sores and bladder infections. Free with a health card.",
+  "phones": [],
+  "website": "",
+  "hours": "Any pharmacy, no appointment",
+  "town": "All Durham",
+  "open24": false,
+  "also": [
+   "clinics"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://lakeridgehealth.on.ca/en/ourservices/resources/Cancer/What-to-Do-if-You-Do-Not-Have-a-Family-Doctor-or-Nurse-Practitioner.pdf",
+  "checked": "2026-12-29"
  }
 ]
