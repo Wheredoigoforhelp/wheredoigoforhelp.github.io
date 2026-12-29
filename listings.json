@@ -58,6 +58,25 @@
  },
  {
   "category": "crisis",
+  "name": "Durham Regional Police, non-emergency",
+  "what": "For police matters that are not an emergency. If anyone is in danger, call 9-1-1.",
+  "phones": [
+   "905-579-1520",
+   "1-888-579-1520"
+  ],
+  "website": "https://www.drps.ca",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "abuse"
+  ],
+  "source": "Durham Regional Police",
+  "source_url": "https://drps.ca/about-us/specialty-units/911-communications/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "crisis",
   "name": "Kids Help Phone",
   "what": "For kids, teens and young adults. Call, or text the word CONNECT. Free and confidential.",
   "phones": [
@@ -230,8 +249,27 @@
  },
  {
   "category": "abuse",
+  "name": "Domestic Violence and Sexual Assault Care Centre",
+  "what": "Confidential hospital care and counselling for ages 16 and up. If it happened in the last 12 days, go to the emergency department at Lakeridge Health Oshawa.",
+  "phones": [
+   "905-576-8711:33286"
+  ],
+  "website": "https://www.lh.ca/our-services/emergency-and-urgent-care/domestic-violence-and-sexual-assault/",
+  "hours": "Open 24 hours",
+  "town": "All Durham",
+  "open24": true,
+  "also": [
+   "crisis",
+   "health"
+  ],
+  "source": "Lakeridge Health",
+  "source_url": "https://www.lh.ca/our-services/emergency-and-urgent-care/domestic-violence-and-sexual-assault/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "abuse",
   "name": "Victim Services of Durham Region",
-  "what": "Safety planning, emotional support and referrals for victims of crime or trauma.",
+  "what": "Safety planning, emotional support and referrals for victims of crime or trauma. Works with Durham Regional Police (DRPS).",
   "phones": [
    "905-721-4226"
   ],
@@ -309,6 +347,25 @@
   "also": [],
   "source": "Durham Region shelters and warming page",
   "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "shelter",
+  "name": "Back Door Mission",
+  "what": "Daytime help for people without a home: meals, showers, clothing, health care and housing support. 66 Simcoe St S, entrance on Debwewin Mikan (formerly Bagot St).",
+  "phones": [
+   "905-728-4664"
+  ],
+  "website": "",
+  "hours": "Weekdays, 10 am to 3 pm",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [
+   "food",
+   "health"
+  ],
+  "source": "Durham Region homeless hubs page",
+  "source_url": "https://www.durham.ca/living-here/housing-and-homelessness/homeless-supports/homeless-hubs-and-street-outreach/",
   "checked": "2026-12-29"
  },
  {
@@ -601,6 +658,22 @@
   "also": [],
   "source": "Durham Region food supports page",
   "source_url": "https://www.durham.ca/living-here/affordability-help-hub/food-supports/",
+  "checked": "2026-12-29"
+ },
+ {
+  "category": "food",
+  "name": "Seventh-day Adventist Church",
+  "what": "Food bank by phone order. Call Monday to Thursday to place an order and get a pick-up time. 1170 King St E.",
+  "phones": [
+   "905-433-8800"
+  ],
+  "website": "",
+  "hours": "",
+  "town": "Oshawa",
+  "open24": false,
+  "also": [],
+  "source": "City of Oshawa support calendar",
+  "source_url": "https://www.oshawa.ca/en/fire-services-community-support/warming-and-support-calendar.aspx",
   "checked": "2026-12-29"
  },
  {
